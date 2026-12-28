@@ -198,8 +198,9 @@ main {
     border: 3px solid var(--color-cta);
     color: var(--color-text-light);
     border-radius: 5px;
-    z-index: 1;
 }
+
+
 
 /* ------------------------------------INDEX (2).HTML------------------------------------ */
 
