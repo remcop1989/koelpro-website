@@ -173,6 +173,26 @@ main {
 
 /* ------------------------------------INDEX.HTML------------------------------------ */
 
+.landingpage {
+    display: flex;
+}
+.landingpage__left-image, .landingpage__right-image {
+    height: 100vh;
+    width: 50vw;
+    object-fit: cover;
+}
+
+.landingpage__left-button, .landingpage__right-button {
+    background-color: var(--color-cta);
+    border: 3px solid var(--color-cta);
+    color: var(--color-text-light);
+    border-radius: 5px;
+}
+
+
+
+/* ------------------------------------INDEX (2).HTML------------------------------------ */
+
 .hero {
     display: grid;
 }
