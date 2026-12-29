@@ -194,8 +194,8 @@ main {
     top: 75%;
     left: 50%;
     transform: translate(-50%, -50%);
-    font-size: 1em;
-    width: 10em;
+    font-size: clamp(0.9rem, 0.5rem + 1.5vw, 1.25rem);
+    width: 8em;
     display: flex;
     justify-content: center;
 }
