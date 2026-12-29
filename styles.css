@@ -84,17 +84,21 @@ main {
     background-color: var(--color-background);
     padding-top: 10px;
     display: flex;
-    flex-direction: column;
+    /* flex-direction: column; */
     /* border-bottom: 2px solid var(--color-primary-blue2); */
     position: sticky;
     top: 0;
     z-index: 100;
-}
-
-.pageheader__top {
-    display: flex;
     align-items: center;
 }
+
+/* .pageheader__top niet meer gebruikt en samengevoegd met .pageheader. Dit ivm div .pageheader
+in html file overbodig */
+/* .pageheader__top {
+    display: flex;
+    align-items: center;
+    height: 100%;
+} */
 
 .pageheader__logo img {
     max-width: 150px;
@@ -128,12 +132,14 @@ main {
     align-items: center;
     /* margin-left: auto;
     margin-right: auto; */
+    height: 100%;
 }
 
 .pageheader__navitem {
     text-decoration: none;
     color: var(--color-text-base);
     padding: 5px;
+    height: 100%;
 }
 
 .pageheader__navitem:hover {
