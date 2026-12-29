@@ -196,6 +196,8 @@ main {
     transform: translate(-50%, -50%);
     font-size: 1em;
     width: 10em;
+    display: flex;
+    justify-content: center;
 }
 
 /* ------------------------------------INDEX (2).HTML------------------------------------ */
