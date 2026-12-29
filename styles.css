@@ -194,13 +194,9 @@ main {
     top: 75%;
     left: 50%;
     transform: translate(-50%, -50%);
-    background-color: var(--color-cta);
-    border: 3px solid var(--color-cta);
-    color: var(--color-text-light);
-    border-radius: 5px;
+    font-size: 1em;
+    width: 10em;
 }
-
-
 
 /* ------------------------------------INDEX (2).HTML------------------------------------ */
 
