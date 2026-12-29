@@ -200,7 +200,246 @@ main {
     justify-content: center;
 }
 
-/* ------------------------------------INDEX (2).HTML------------------------------------ */
+/* ------------------------------------PARTICULIER.HTML------------------------------------ */
+
+.hero {
+    display: grid;
+}
+
+.hero__image {
+    grid-area: 1 / 1;
+    width: 100vw;
+    height: 500px;
+    /* min-height: clamp(300px, 50vw, 700px); */
+    object-fit: cover;
+}
+
+.hero__text {
+    grid-area: 1 / 1;
+    padding: clamp(15px, 3vw, 40px);
+    display: flex;
+    flex-direction: column;
+    gap: clamp(16px, 4vw, 48px);
+}
+
+.introductie {
+    /* background-color: var(--color-primary-blue); */
+    background-color: var(--color-primary-white);
+    display: flex;
+    flex-wrap: nowrap;
+    /* flex-direction: column; */
+}
+
+.introductie__voorstellen {
+    display: flex;
+    align-items: center;
+}
+
+.introductie img {
+    float: left;
+    margin-right: 15px;
+    border-radius: 30px;
+}
+
+.introductie__tekst {
+    width: 50vw;
+}
+
+.values {
+    background-color: var(--color-background);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.values__h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.values__cardcontainer {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-evenly;
+}
+
+.values__img {
+    width: 100%;
+    flex: 1 1 auto;   
+    min-height: 0;      
+    min-width: 0;
+    object-fit: scale-down;
+}
+
+.values__card {
+    /* aspect-ratio: 1 / 1; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* flex: 1 1 0;
+    min-height: 0;
+    min-width: 0; */
+    height: 20vh;
+    width: 40vh;
+}
+
+.projects {
+    /* background-color: var(--color-primary-blue); */
+    background-color: var(--color-primary-white);
+    display: flex;
+    justify-content: center;
+}
+
+.projects h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.projects__gallery {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0px;
+    margin-top: 10px;
+    scrollbar-width: none;
+    scroll-marker-group: after;
+}
+
+.projects__img::scroll-marker {
+    content: " ";
+    border: 1px solid var(--color-cta);
+    height: 1em;
+    width: 1em;
+    border-radius: 50%;
+}
+
+.projects__img {
+    flex: 0 0 auto;
+    width: 260px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    scroll-snap-align: start;
+}
+
+.werkwijze {
+    background-color: var(--color-background);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.werkwijze__cardcontainer {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-evenly;
+}
+
+.werkwijze__title {
+    display: flex;
+    justify-content: center;
+}
+
+.werkwijze__img {
+    width: 100%;
+    flex: 1 1 auto;   
+    min-height: 0;      
+    min-width: 0;
+    object-fit: scale-down;
+}
+
+.werkwijze__card {
+    /* aspect-ratio: 1 / 1; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* flex: 1 1 0;
+    min-height: 0;
+    min-width: 0; */
+    height: auto;
+    /* width: 40vh; */
+    /* flex: 1; */
+}
+
+.reviews__title {
+    display: flex;
+    justify-content: center;
+}
+
+.reviews {
+    /* background-color: var(--color-primary-blue); */
+    background-color: var(--color-primary-white);
+    /* width: 100vw; */
+    margin: 15px;
+}
+
+.reviews__cards {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    /* width: 100vw; */
+    display: flex;
+    flex-direction: row;
+    --card-width: min(90%, 500px);
+    gap: 50px;                      
+    padding-block: 10px;         /* voorkomt afgeknipte box-shadow */
+    /* verwijder max-width en margin-inline uit mijn vorige voorstel */
+    scrollbar-width: none;
+    padding-bottom: 20px;
+    scroll-marker-group: after;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.reviews__cards::-webkit-scrollbar {
+    display: none;
+}
+
+.reviews__card {
+    background-color: var(--color-background);
+    scroll-snap-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 0 0 var(--card-width);
+    /* margin-inline: calc((100% - var(--card-width)) / 2); */
+    padding: 0 50px 0 50px;
+    height: 200px;
+}
+
+.reviews__card i {
+    margin-top: 5px;
+}
+
+.reviews__cards::after {
+    content: "";
+    /* flex: 0 0 calc((100% - var(--card-width)) / 2); */
+}
+
+.reviews__card::scroll-marker {
+    content: " ";
+    border: 1px solid var(--color-cta);
+    height: 1em;
+    width: 1em;
+    border-radius: 50%;
+}
+
+::scroll-marker-group {
+    display: flex;
+    gap: 0.2em;
+    justify-content: center;
+    margin-top: 5px;    
+}
+
+::scroll-marker:target-current {
+  background: var(--color-cta);
+}
+
+/* ------------------------------------ZAKELIJK.HTML------------------------------------ */
 
 .hero {
     display: grid;
