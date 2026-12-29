@@ -137,8 +137,8 @@ main {
 }
 
 .pageheader__navitem:hover {
-    text-decoration: underline;
-    color: var(--color-cta);
+    color: var(--color-text-light);
+    background-color: var(--color-primary-blue2);
 }
 
 .pageheader__contactphone, .pageheader__contactemail {
