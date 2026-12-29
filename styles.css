@@ -217,6 +217,10 @@ main {
     .landingpage:hover .landingpage__half:not(:hover) .overlay {
         opacity: 1;
     }
+
+    .landingpage:not(:hover) .landingpage__right .overlay {
+        opacity: 1;
+    }
 }
 
 /* ------------------------------------PARTICULIER.HTML------------------------------------ */
